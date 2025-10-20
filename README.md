@@ -9,7 +9,7 @@
 - 😄 Pronouns: any pronouns
 - ⚡ Fun fact: 🌯
 -->
-- ♿Studing in Nanjing University (majority is artificial intelligence)
+- ♿undergratuate of Nanjing University (major in artificial intelligence)
 - 🍾any pronouns
 - 😇vscode user(recently learning cpp and later python)
 - 🌯reach me through: blitzesus@gmail.com
